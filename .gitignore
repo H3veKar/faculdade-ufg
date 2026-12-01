@@ -1,0 +1,10 @@
+# IDEs
+.idea/
+*.iml
+.vscode/
+out/
+bin/
+target/
+
+# Sistema
+.DS_Store
